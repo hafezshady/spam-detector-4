@@ -1,5 +1,5 @@
 import streamlit as st
-
+import model
 from model.predict import inference
 
 st.title("Spam Detector")
