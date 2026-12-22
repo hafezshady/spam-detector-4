@@ -5,7 +5,7 @@ import pandas as pd
 import streamlit as st
 
 BASE_DIR = Path(__file__).resolve().parent
-MODEL_PATH = BASE_DIR / "model" / "spam_classifier.pkl"
+MODEL_PATH = BASE_DIR / "model" / "model.pkl"
 METRICS_PATH = BASE_DIR / "model" / "metrics.json"
 
 st.set_page_config(
@@ -29,7 +29,7 @@ st.write(
 )
 
 if model is None:
-    st.error("The trained model was not found. Run `python train.py` first.")
+    st.error("The trained model was not found. Run `python predict.py` first.")
     st.stop()
 
 tab_single, tab_batch, tab_about = st.tabs(
