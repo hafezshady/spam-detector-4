@@ -1,7 +1,6 @@
 import os
 import sys
 import streamlit as st
-import model
 print("Current directory:", os.getcwd())
 print("Python path:", sys.path)
 print("Files:", os.listdir())
