@@ -1,4 +1,5 @@
 import streamlit as st
+!pip install model
 import model
 from model.predict import inference
 
