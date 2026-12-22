@@ -5,8 +5,6 @@ print("Current directory:", os.getcwd())
 print("Python path:", sys.path)
 print("Files:", os.listdir())
 
-
-from model.predict import inference
 from model.predict import predict
 from model.preprocess import preprocess
 
